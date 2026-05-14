@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorSite Free - No API Website Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">CS</div>
+      <div>
+        <h1>CreatorSite Free</h1>
+        <p>No API website builder</p>
+      </div>
+    </div>
+    <button id="modeBtn">☀️</button>
+  </header>
+
+  <main class="app">
+    <section class="panel form-panel">
+      <span class="badge">100% API Free</span>
+      <h2>Build a website from templates</h2>
+      <p class="sub">Fill details, generate, preview, copy or download your website.</p>
+
+      <label>Website type</label>
+      <select id="siteType">
+        <option value="portfolio">Portfolio</option>
+        <option value="business">Business</option>
+        <option value="linkbio">Link-in-bio</option>
+        <option value="restaurant">Restaurant</option>
+        <option value="school">School Project</option>
+      </select>
+
+      <label>Design style</label>
+      <select id="styleType">
+        <option value="dark">Dark Neon</option>
+        <option value="light">Clean Light</option>
+        <option value="luxury">Luxury Gold</option>
+        <option value="gradient">Gradient Modern</option>
+      </select>
+
+      <label>Name / Brand</label>
+      <input id="nameInput" placeholder="Example: Rezon Haque" />
+
+      <label>Short tagline</label>
+      <input id="taglineInput" placeholder="Example: Student developer & creator" />
+
+      <label>Description</label>
+      <textarea id="descInput" placeholder="Write about yourself, your business, product, or project."></textarea>
+
+      <div class="grid">
+        <div>
+          <label>Primary button text</label>
+          <input id="buttonText" placeholder="Visit My Website" />
+        </div>
+        <div>
+          <label>Button link</label>
+          <input id="buttonLink" placeholder="https://example.com" />
+        </div>
+      </div>
+
+      <label>Sections / Features / Projects</label>
+      <textarea id="itemsInput" placeholder="Write one item per line. Example:
+Web Development
+AI Tools
+THE VOID Book"></textarea>
+
+      <label>Contact / Social link</label>
+      <input id="contactInput" placeholder="Instagram, email, WhatsApp, or website link" />
+
+      <div class="actions">
+        <button id="sampleBtn">Sample</button>
+        <button id="generateBtn">Generate Website</button>
+      </div>
+
+      <button id="clearBtn" class="ghost">Clear</button>
+    </section>
+
+    <section class="panel output-panel">
+      <div class="tabs">
+        <button class="tab active" data-tab="preview">Preview</button>
+        <button class="tab" data-tab="code">Code</button>
+      </div>
+
+      <div id="previewTab" class="tab-content active">
+        <iframe id="preview"></iframe>
+      </div>
+
+      <div id="codeTab" class="tab-content">
+        <div class="code-actions">
+          <button id="copyBtn">Copy Code</button>
+          <button id="downloadBtn">Download HTML</button>
+        </div>
+        <textarea id="codeOutput" spellcheck="false"></textarea>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
